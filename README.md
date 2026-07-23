@@ -1,5 +1,4 @@
 🛢SQL Project | Online Book Store Database Analysis
-
 I recently completed an end-to-end SQL project on an Online Book Store, where I designed the database, imported raw CSV data, and derived meaningful business insights using SQL.
 
 🔹 Project Overview
