@@ -46,7 +46,7 @@ An online book store generates data across three core areas — its catalog, its
 - Handling missing data with `COALESCE`
 - Real-world problem solving: inventory reconciliation and revenue/customer analysis
 
-## Dashboard / Model / Output
+## Output
 The output of this project is a PostgreSQL database (`books`, `customers`, `orders`) plus a set of analytical SQL queries (see `datasql.sql`) that return business-ready result sets — including revenue by genre, top customers, most-ordered books, and remaining stock per title — directly from the command line or any SQL client connected to the database.
 
 ## How to Run This Project?
